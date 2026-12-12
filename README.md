@@ -92,6 +92,32 @@ Full list with LCSC part numbers: [`BOM.csv`](BOM.csv).
 - **Compass placement:** keep the board away from power wires and motors. The magnetometer reads every nearby current.
 - **Firmware setup:** for ArduPilot, set `GPS_TYPE = 17/18` for moving-baseline setups or `GPS_TYPE = 1` (auto) for single-unit RTK, and send corrections over MAVLink (`GPS_INJECT_TO`) or into UART2 from a telemetry radio.
 
+## Applications
+
+- Centimetre-level positioning for mapping and survey drones
+- Precision landing and accurate waypoint missions
+- RTK base or rover for ArduPilot moving-baseline yaw
+- Agriculture and surveying robots
+
+## FAQ
+
+<details><summary><b>How accurate is RTK?</b></summary>
+
+With corrections from a base or NTRIP caster, the ZED-F9P reaches about 1 cm + 1 ppm horizontally.
+
+</details>
+
+<details><summary><b>Does it plug into a Pixhawk?</b></summary>
+
+Yes, the GH1.25 8-pin cable follows the common GPS + compass pinout (5 V, TX, RX, SDA, SCL, GND).
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ZED-F9P RTK GPS PCB** · **DIY RTK GPS drone** · **u-blox F9P module** · **RTK GNSS Pixhawk** · **centimeter GPS drone** · **ZED-F9P EasyEDA**.
+
+
 ## More projects
 
 <table>
